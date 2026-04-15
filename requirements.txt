@@ -1,0 +1,21 @@
+# requirements.txt
+# Week 08 · Monday — Time Series & Predictive Modeling
+# Python 3.10+
+
+# Core data
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Statistical / time-series modeling
+statsmodels>=0.14.0
+
+# Machine learning
+scikit-learn>=1.3.0
+
+# Visualisation
+matplotlib>=3.7.0
+
+# Jupyter (for running the notebook)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+nbconvert>=7.0.0
